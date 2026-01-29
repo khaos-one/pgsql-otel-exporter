@@ -1,0 +1,47 @@
+# Cargo
+/target/
+**/*.rs.bk
+Cargo.lock.bak
+
+# RustRover / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Локальные env-файлы (секреты)
+.env
+.env.local
+.env.*.local
+dev.env
+*.env
+!example.env
+
+# Сборка и отладка
+*.pdb
+*.so
+*.dylib
+*.dll
+
+# Профилирование / бенчмарки
+*.profraw
+*.profdata
+perf.data
+
+# rustfmt / анализаторы
+rustfmt.toml.bak

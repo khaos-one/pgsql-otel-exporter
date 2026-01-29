@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pgsql-otel-exporter
+  labels:
+    app: pgsql-otel-exporter
+data:
+  PG_CONNECT_DB: "postgres"
+  SCRAPE_INTERVAL_SECONDS: "60"
+  OTEL_EXPORTER_OTLP_ENDPOINT: "http://otel-collector.observability.svc.cluster.local:4317"
+  OTEL_SERVICE_NAME: "pgsql-otel-exporter"
+  # OTEL_USE_HTTP: "true"
+  # PG_TABLE_LIMIT: "500"
